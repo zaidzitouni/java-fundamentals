@@ -1,4 +1,4 @@
-package dev.zaid.jf.errors;
+package dev.zaid.jf.errors.kinds;
 
 public class RuntimeError {
     static void main() {
